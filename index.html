@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://www.gstatic.com; style-src 'self'; connect-src https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com; img-src 'self' data:; frame-src https://tigris-52040.firebaseapp.com; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Tigris</title>
+<link rel="stylesheet" href="./style.css">
+<link rel="icon" type="image/svg+xml" href="./favicon.svg">
+<!-- Upload your favicon.svg in the same folder as this file.
+     If you ever use a different type, replace the line above with one of these:
+<link rel="icon" href="./favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="./favicon.png">
+-->
+</head>
+<body>
+<div id="app">
+  <main id="log" aria-live="polite" aria-label="Messages"></main>
+  <div id="note" role="status"></div>
+  <form id="composer" autocomplete="off">
+    <label id="me" for="msg">@Anonymous :</label>
+    <input id="msg" type="text" maxlength="500" autocomplete="off" autocapitalize="off" spellcheck="false"
+           data-lpignore="true" data-1p-ignore="true" disabled>
+  </form>
+</div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
