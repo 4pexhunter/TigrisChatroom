@@ -7,7 +7,7 @@ import {
 
 // Public Firebase web config (identifiers, not secrets). Firestore rules protect the data.
 const firebaseConfig = {
-  apiKey: "AIzaSyBOQIkeaXQYWcS6uvHakOYuDt_t2SunOK4",
+  apiKey: "",//api key hre
   authDomain: "tigris-52040.firebaseapp.com",
   projectId: "tigris-52040",
   storageBucket: "tigris-52040.firebasestorage.app",
