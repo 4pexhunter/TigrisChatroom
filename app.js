@@ -182,7 +182,7 @@ function showLobby() {
   logEl.textContent = "";
   addLine("tigris: anonymous, encrypted rooms.");
   addLine("");
-  addLine("/new      create a room (/new random makes a strong key for you)", "sys");
+  addLine("/new      (/new random makes a strong key for you)", "sys");
   addLine("/join     enter a room with its key", "sys");
   addLine("/leave    leave the current room", "sys");
   addLine("/link     copy an invite link for the current room", "sys");
